@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "config_version": 28,
+  "config_version": 29,
   "app_config": {
-    "force_update_version_code": 35,
-    "is_update_optional": true,
+    "force_update_version_code": 40,
+    "is_update_optional": false,
     "youtube_video_id": "0PfNtvAOhQM"
   },
   "links_config": {
